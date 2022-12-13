@@ -47,3 +47,4 @@ Here's the output:
 (1,)
 |S80
 ```
+The use of ['S' is not recommended](https://stackoverflow.com/questions/46051977/what-is-the-default-dtype-for-str-like-input-in-numpy).
