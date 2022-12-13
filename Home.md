@@ -66,3 +66,6 @@ Data value might be different.
 ```
 Binary files ATL08.zarr/ds_geosegments/0 and ATL08dt.zarr/ds_geosegments/0 differ
 ```
+
+DataTree uses lz4 compression for this dataset, 
+which increases size of data from 5 to 21 bytes.
