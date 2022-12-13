@@ -2,7 +2,7 @@ Welcome to the kerchunk wiki!
 
 # DataTree
 
-Kerchunk has explicit size for string.
+DataTree says object for string. Kerchunk has explicit size for string.
 ```
 bash-3.2$ diff dt.txt ker.txt 
 40,42c40,42
