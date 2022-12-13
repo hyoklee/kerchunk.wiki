@@ -9,3 +9,21 @@ File "/Users/hyoklee/miniconda3/lib/python3.9/site-packages/zarr/core.py", line 
     chunk = ensure_ndarray_like(cdata).view(self._dtype)
 ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array.
 ```
+
+The above error is caused by the following code:
+```
+            if write_direct:
+
+                # optimization: we want the whole chunk, and the destination is
+                # contiguous, so we can decompress directly from the chunk
+                # into the destination array
+                if self._compressor:
+                    if isinstance(cdata, PartialReadBuffer):
+                        cdata = cdata.read_full()
+                    self._compressor.decode(cdata, dest)
+                else:
+                    chunk = ensure_ndarray_like(cdata).view(self._dtype)
+                    chunk = chunk.reshape(self._chunks, order=self._order)
+                    np.copyto(dest, chunk)
+                return
+```
