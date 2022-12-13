@@ -27,3 +27,9 @@ The above error is caused by the following code:
                     np.copyto(dest, chunk)
                 return
 ```
+
+It fails to handle the following attribute:
+
+```
+ATL08dt.h5.zarr/ancillary_data/land/night_thresh/.zattrs:    "description": "Solar elevation threshold for determining night time conditions. (Default =0.0)",
+```
