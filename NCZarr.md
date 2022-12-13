@@ -2,3 +2,6 @@ Use the following command to test Zarr.
 ```
 ncdump -h "file://$PWD/ATL08n.zarr#mode=nczarr"    
 ```
+
+The above command gives Segmentation fault 11 for the flattened ATL08
+that Hyrax **fileout_netcdf** generated.
