@@ -33,3 +33,17 @@ It fails to handle the following attribute:
 ```
 ATL08dt.h5.zarr/ancillary_data/land/night_thresh/.zattrs:    "description": "Solar elevation threshold for determining night time conditions. (Default =0.0)",
 ```
+
+Add the following lines to core.py:
+```
+                    print(dest)
+                    print(self._chunks)
+                    print(self._dtype)
+```
+
+Here's the output:
+```
+[b'Solar elevation threshold for determining night time conditions. (Default =0.0)']
+(1,)
+|S80
+```
