@@ -28,3 +28,41 @@ bash-3.2$ diff dt.txt ker.txt
 ---
 >  │   └── version (1,) |S80
 ```
+
+DataTree has all attributes under .zmetadata.
+|      | Kerchunk | DataTree |
+|------|----------|----------|
+|Lines | 165      | 6233     |
+
+DataTree stores groups.
+```
+Only in ATL08dt.zarr: METADATA
+Only in ATL08dt.zarr: ancillary_data
+```
+
+DataTree identifies lz4 compressor.
+```
+diff -r ATL08.zarr/ds_geosegments/.zarray ATL08dt.zarr/ds_geosegments/.zarray
+5c5,11
+<     "compressor": null,
+---
+>     "compressor": {
+>         "blocksize": 0,
+>         "clevel": 5,
+>         "cname": "lz4",
+>         "id": "blosc",
+>         "shuffle": 1
+>     },
+```
+
+DataTree sets fill value as NULL.
+```
+<     "fill_value": 0,
+---
+>     "fill_value": null,
+```
+
+Data value might be different.
+```
+Binary files ATL08.zarr/ds_geosegments/0 and ATL08dt.zarr/ds_geosegments/0 differ
+```
