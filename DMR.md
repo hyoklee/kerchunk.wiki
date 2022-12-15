@@ -14,6 +14,11 @@ Hyrax produces 4.5G CVS without any issue although it takes 10+ minutes.
 
 ```Failed to locate resource: /AMSR_2_L3_DailySnow_P00_20160831.he5.dmrpp.dmr```
 
+```File "/Users/hyoklee/miniconda3/lib/python3.9/site-packages/pydap/handlers/dap.py", line 203, in safe_dmr_and_data
+    dmr = dmr[4:] + b'</Dataset>'
+UnboundLocalError: local variable 'dmr' referenced before assignment```
+
+
 # Pydap and DAP2
 
 Pydap can't handle 3D dataset with unlimited dimension `analysed_sst`.
