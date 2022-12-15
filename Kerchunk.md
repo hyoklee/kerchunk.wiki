@@ -28,10 +28,5 @@ Zarr fails to read the following datasets from Kerchunk files.
 # ATL08_20181014084920_02400109_003_01.h5.json
 
 * /ancillary_data/release: ```ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array.```
-* 
+* /ancillary_data/version: ```ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array.```
 
-```
-ValueError: When changing to a larger dtype, 
-its size must be a divisor of the total size in bytes 
-of the last axis of the array.
-```
