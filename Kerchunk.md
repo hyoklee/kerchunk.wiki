@@ -1,4 +1,6 @@
 Zarr fails to read the following datasets from Kerchunk files.
+The list is [cumulative](https://github.com/hyoklee/kerchunk/blob/main/zdset.py) 
+and doesn't repeat the same dataset name from the previous file.
 
 # 20220524080000-STAR-L2P_GHRSST-SSTsubskin-ABI_G17-ACSPO_V2.71-v02.0-fv01.0.nc.h5.json
 
