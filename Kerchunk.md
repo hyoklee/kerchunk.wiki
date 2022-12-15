@@ -23,10 +23,12 @@ Zarr fails to load dataset from Kerchunk files.
 # AMSR_2_L3_DailySnow_P00_20160831.he5.json
 
 * /HDFEOS INFORMATION/CoreMetadata.0: ```IndexError: too many indices for array; expected 0, got 1```
+* /HDFEOS INFORMATION/StructMetadata.0:```IndexError: too many indices for array; expected 0, got 1```
 
-# ATL08
+# ATL08_20181014084920_02400109_003_01.h5.json
 
-  Zarr can't read `/ancillary_data/release`:
+* /ancillary_data/release: ```ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array.```
+* 
 
 ```
 ValueError: When changing to a larger dtype, 
