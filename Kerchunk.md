@@ -1,4 +1,4 @@
-Zarr fails to load dataset from Kerchunk files.
+Zarr fails to read the following datasets from Kerchunk files.
 
 # 20220524080000-STAR-L2P_GHRSST-SSTsubskin-ABI_G17-ACSPO_V2.71-v02.0-fv01.0.nc.h5.json
 
