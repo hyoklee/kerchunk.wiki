@@ -3,6 +3,7 @@ Zarr fails to load dataset from Kerchunk files.
 # 20220524080000-STAR-L2P_GHRSST-SSTsubskin-ABI_G17-ACSPO_V2.71-v02.0-fv01.0.nc.h5.json
 
 * /geostationary
+* /crs
 
 # ATL08
 
