@@ -2,14 +2,22 @@ Zarr fails to load dataset from Kerchunk files.
 
 # 20220524080000-STAR-L2P_GHRSST-SSTsubskin-ABI_G17-ACSPO_V2.71-v02.0-fv01.0.nc.h5.json
 
-* /geostationary
-* /crs
-* /dt_analysis
-* /l2p_flags
-* /l3s_sst_reference
+* /geostationary: ```IndexError: too many indices for array; expected 0, got 1```
+* /crs: ```IndexError: too many indices for array; expected 0, got 1```
+* /dt_analysis: ```ValueError: Shuffle buffer is not an integer multiple of elementsize```
+* /l2p_flags: ```ValueError: cannot reshape array of size 106751 into shape (1,1800,3600)```
+* /l3s_sst_reference: ```ValueError: Shuffle buffer is not an integer multiple of elementsize```
 * /quality_level: ```ValueError: cannot reshape array of size 94601 into shape (1,2250,4500)```
 * /satellite_zenith_angle: ```ValueError: Shuffle buffer is not an integer multiple of elementsize```
 * /sea_surface_temperature: ```ValueError: Shuffle buffer is not an integer multiple of elementsize```
+* /sses_bias: ```ValueError: cannot reshape array of size 393656 into shape (1,2250,4500)```
+* /sses_standard_deviation: ```ValueError: cannot reshape array of size 270531 into shape (1,2250,4500)```
+* /sst_count: ```ValueError: cannot reshape array of size 168432 into shape (1,2250,4500)```
+* /sst_dtime: ```ValueError: Shuffle buffer is not an integer multiple of elementsize```
+
+# 20220607120000-STAR-L3S_GHRSST-SSTsubskin-LEO_PM_D-ACSPO_V2.80-v02.0-fv01.0.nc.h5.json
+
+* /sst_source: ```ValueError: cannot reshape array of size 170249 into shape (1,2250,4500)```
 
 # ATL08
 
