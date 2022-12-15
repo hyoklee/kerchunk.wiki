@@ -30,3 +30,8 @@ Zarr fails to read the following datasets from Kerchunk files.
 * /ancillary_data/release: ```ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array.```
 * /ancillary_data/version: ```ValueError: When changing to a larger dtype, its size must be a divisor of the total size in bytes of the last axis of the array.```
 
+# OMI-Aura_L2-OMNO2_2016m0215t0210-o61626_v003-2016m0215t200753.he5.json
+
+* /HDFEOS INFORMATION/ArchivedMetadata.0: ```IndexError: too many indices for array; expected 0, got 1```
+
+
