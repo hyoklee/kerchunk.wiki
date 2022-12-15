@@ -18,6 +18,11 @@ Zarr fails to load dataset from Kerchunk files.
 # 20220607120000-STAR-L3S_GHRSST-SSTsubskin-LEO_PM_D-ACSPO_V2.80-v02.0-fv01.0.nc.h5.json
 
 * /sst_source: ```ValueError: cannot reshape array of size 170249 into shape (1,2250,4500)```
+* /wind_speed: ```ValueError: cannot reshape array of size 294150 into shape (1,2250,4500)```
+
+# AMSR_2_L3_DailySnow_P00_20160831.he5.json
+
+* /HDFEOS INFORMATION/CoreMetadata.0: ```IndexError: too many indices for array; expected 0, got 1```
 
 # ATL08
 
