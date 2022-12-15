@@ -4,6 +4,7 @@ Zarr fails to load dataset from Kerchunk files.
 
 * /geostationary
 * /crs
+* /dt_analysis
 
 # ATL08
 
