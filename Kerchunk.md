@@ -7,6 +7,9 @@ Typical error message: ```ValueError: cannot reshape array of size 94601 into sh
 * /geostationary
 * /crs
 * /dt_analysis
+* /l2p_flags
+* /l3s_sst_reference
+* /quality_level
 
 # ATL08
 
