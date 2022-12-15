@@ -2,6 +2,8 @@ Zarr fails to load dataset from Kerchunk files.
 
 # 20220524080000-STAR-L2P_GHRSST-SSTsubskin-ABI_G17-ACSPO_V2.71-v02.0-fv01.0.nc.h5.json
 
+Typical error message: ```ValueError: cannot reshape array of size 94601 into shape (1,2250,4500)```
+
 * /geostationary
 * /crs
 * /dt_analysis
