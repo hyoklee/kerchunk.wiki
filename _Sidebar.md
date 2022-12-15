@@ -1,2 +1,2 @@
-[Kerchunk](Kerchunk)
-[DMR++](DMR)
+* [Kerchunk](Kerchunk)
+* [DMR++](DMR)
