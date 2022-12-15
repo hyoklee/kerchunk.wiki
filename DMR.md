@@ -39,7 +39,7 @@ VNP09A1.A2015257.h29v11.001.2016221164845.h5
 ```
 
 
-## <Dimension> Handling
+## Dimension as Dataset
 
 Pydap generates extra dataset from DMR++ dimension. DDS doesn't have it.
 
