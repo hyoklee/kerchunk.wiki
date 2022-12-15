@@ -40,12 +40,14 @@ VNP09A1.A2015257.h29v11.001.2016221164845.h5
 
 ## AMSR_2_L3_DailySnow_P00_20160831.he5.h5.dmrpp
 
-```Failed to locate resource: /AMSR_2_L3_DailySnow_P00_20160831.he5.dmrpp.dmr```
-
-```File "/Users/hyoklee/miniconda3/lib/python3.9/site-packages/pydap/handlers/dap.py", line 203, in safe_dmr_and_data
-    dmr = dmr[4:] + b'</Dataset>'
-UnboundLocalError: local variable 'dmr' referenced before assignment```
-
+Pydap generates extra dataset from DMR++ dimension. DDS doesn't have it.
+```
+/HDFEOS/GRIDS/Northern_Hemisphere/XDim
+Traceback (most recent call last):
+  File "/Users/hyoklee/miniconda3/lib/python3.9/site-packages/pydap/model.py", line 239, in __getattr__
+    return self.attributes[attr]
+KeyError: '_is_string_dtype'
+```
 
 # Pydap and DAP2
 
