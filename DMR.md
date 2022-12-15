@@ -38,9 +38,12 @@ VNP09A1.A2015257.h29v11.001.2016221164845.h5
 /HDFEOS_INFORMATION/StructMetadata_0
 ```
 
-## AMSR_2_L3_DailySnow_P00_20160831.he5.h5.dmrpp
+
+## <Dimension> Handling
 
 Pydap generates extra dataset from DMR++ dimension. DDS doesn't have it.
+
+### AMSR_2_L3_DailySnow_P00_20160831.he5.h5.dmrpp
 ```
 /HDFEOS/GRIDS/Northern_Hemisphere/XDim
 Traceback (most recent call last):
