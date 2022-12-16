@@ -60,6 +60,14 @@ Traceback (most recent call last):
 KeyError: '_is_string_dtype'
 ```
 
+### OMI-Aura_L2-OMNO2_2016m0215t0210-o61626_v003-2016m0215t200753.he5.h5.dmrpp
+```
+/HDFEOS/SWATHS/ColumnAmountNO2/nXtrack
+Traceback (most recent call last):
+  File "/Users/hyoklee/miniconda3/lib/python3.9/site-packages/pydap/model.py", line 239, in __getattr__
+    return self.attributes[attr]
+KeyError: '_is_string_dtype'
+```
 # Pydap and DAP2
 
 Pydap can't handle 3D dataset with unlimited dimension `analysed_sst`.
