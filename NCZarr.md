@@ -17,9 +17,9 @@ The output file will be `zarr/`.
 ncgen fails.
 
 ```console
-$ ncgen -4 -o "file://zarr#mode=nczarr" SMAP_L3_SM_P_20150406_R14010_001.cdl 
-ncgen: NetCDF: NCZarr error
-	(/Users/runner/miniforge3/conda-bld/libnetcdf_1630368167464/work/ncgen/genbin.c:genbin_netcdf:167)
+$ ncgen -4 -o "file://zarr#mode=nczarr" ATL08_20181014084920_02400109_003_01.cdl 
+ncgen: NetCDF: Invalid dimension size
+	(/Users/runner/miniforge3/conda-bld/libnetcdf_1630368167464/work/ncgen/genbin.c:genbin_netcdf:103)
 ```
 # SMAP
 
