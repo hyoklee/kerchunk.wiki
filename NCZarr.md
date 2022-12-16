@@ -11,3 +11,22 @@ Use the following command to generate Zarr from CDL.
 ncgen -4 -o "file://zarr#mode=nczarr,file" feb.cdl
 ```
 The output file will be `zarr/`.
+
+# ATL08
+
+ncgen fails.
+
+```console
+$ ncgen -4 -o "file://zarr#mode=nczarr" SMAP_L3_SM_P_20150406_R14010_001.cdl 
+ncgen: NetCDF: NCZarr error
+	(/Users/runner/miniforge3/conda-bld/libnetcdf_1630368167464/work/ncgen/genbin.c:genbin_netcdf:167)
+```
+# SMAP
+
+ncgen fails.
+
+```console
+$ ncgen -4 -o "file://zarr#mode=nczarr" SMAP_L3_SM_P_20150406_R14010_001.cdl 
+ncgen: NetCDF: NCZarr error
+	(/Users/runner/miniforge3/conda-bld/libnetcdf_1630368167464/work/ncgen/genbin.c:genbin_netcdf:167)
+```
