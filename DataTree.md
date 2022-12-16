@@ -7,6 +7,8 @@ UnicodeDecodeError: 'utf-8' codec can't decode byte 0xc6 in position
 100004: invalid continuation byte
 ```
 
+DataTree gives `Segmentation Fault` for `SMAP_L3_SM_P_20150406_R14010_001.h5`.
+
 
 # tree() difference
 
