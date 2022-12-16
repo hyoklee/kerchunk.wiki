@@ -41,11 +41,19 @@ VNP09A1.A2015257.h29v11.001.2016221164845.h5
 
 ## Dimension as Dataset
 
-Pydap generates extra dataset from DMR++ dimension. DDS doesn't have it.
+Pydap generates extra dataset from DMR++ `<Dimension>`. DDS doesn't have it.
 
 ### AMSR_2_L3_DailySnow_P00_20160831.he5.h5.dmrpp
 ```
 /HDFEOS/GRIDS/Northern_Hemisphere/XDim
+Traceback (most recent call last):
+  File "/Users/hyoklee/miniconda3/lib/python3.9/site-packages/pydap/model.py", line 239, in __getattr__
+    return self.attributes[attr]
+KeyError: '_is_string_dtype'
+```
+### GLDAS_NOAH025_3H.A20210101.0000.021.nc4.h5.dmrpp
+```
+bnds
 Traceback (most recent call last):
   File "/Users/hyoklee/miniconda3/lib/python3.9/site-packages/pydap/model.py", line 239, in __getattr__
     return self.attributes[attr]
