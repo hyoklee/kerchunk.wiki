@@ -23,8 +23,8 @@ ncgen: NetCDF: Invalid dimension size
 ```
 
 nicks also fails.
-```
-$ncks ATL08_20181014084920_02400109_003_01.h5 "file://foo#mode=nczarr,file"
+```console
+$ ncks ATL08_20181014084920_02400109_003_01.h5 "file://foo#mode=nczarr,file"
 ERROR: nco_def_dim() cannot define dimension "phony_dim_7" with illegal size = 0L
 nco_err_exit(): ERROR Short NCO-generated message (usually name of function that triggered error): nco_def_dim()
 nco_err_exit(): ERROR Error code is -63. Translation into English with nc_strerror(-63) is "NetCDF: Invalid dimension size"
