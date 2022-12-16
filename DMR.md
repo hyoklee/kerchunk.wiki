@@ -2,10 +2,25 @@ Use Docker to generate DMR++.
 
 # Pydap and DAP4
 Pydap has new `dap4://opendap_url` scheme.
+However, Pydap seems completely broken for DAP4.
 
-Pydap seems completely broken for DAP4.
- 
-For example, reading a variable `analysed_sst` through `dap4://`hangs 
+## Bogus DAP2 Request
+
+DAP4 request makes a bogus DAP2 request.
+Both SMAP and SWOT causes 500 error due to `Int64` dataset.
+```
+webob.exc.HTTPError: 500 Internal Server Error
+Error { 
+    code = 500;
+    message = "An internal error was encountered in D4Attributes.cc at line 297:
+Unable to convert DAP4 attribute to DAP2. There is no accepted DAP2 representation of Int64.
+Please report this to support@opendap.org";
+}
+```
+
+## Large Dataset with Unlimited Dimension
+
+Reading a variable `analysed_sst` through `dap4://` hangs 
 for `20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5.dmrpp` dataset.
 The variable has 1x17999x36000 shape. 
 Hyrax produces 4.5G CVS without any issue although it takes 10+ minutes.
