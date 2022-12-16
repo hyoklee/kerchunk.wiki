@@ -40,3 +40,11 @@ $ ncgen -4 -o "file://zarr#mode=nczarr" SMAP_L3_SM_P_20150406_R14010_001.cdl
 ncgen: NetCDF: NCZarr error
 	(/Users/runner/miniforge3/conda-bld/libnetcdf_1630368167464/work/ncgen/genbin.c:genbin_netcdf:167)
 ```
+
+nicks fails.
+```console
+$ ncks SMAP_L3_SM_P_20150406_R14010_001.h5 "file://foo#mode=nczarr,file"
+nco_err_exit(): ERROR Short NCO-generated message (usually name of function that triggered error): nco_def_var_deflate()
+nco_err_exit(): ERROR Error code is -136. Translation into English with nc_strerror(-136) is "NetCDF: Filter error: undefined filter encountered"
+nco_err_exit(): ERROR NCO will now exit with system call exit(EXIT_FAILURE)
+```
