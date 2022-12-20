@@ -1,5 +1,22 @@
 Use Docker to generate DMR++.
 
+# build_dmrpp_generator
+DMR++ has an extra attribute that the original file doesn't have.
+DMR++ `Attribute` type can be `Container`, which Kerchunk doesn't support.
+
+```xml
+    <Attribute name="build_dmrpp_metadata" type="Container">
+        <Attribute name="build_dmrpp" type="String">
+            <Value>3.20.13-240</Value>
+        </Attribute>
+        <Attribute name="bes" type="String">
+            <Value>3.20.13-240</Value>
+        </Attribute>
+        <Attribute name="libdap" type="String">
+            <Value>libdap-3.20.11-74</Value>
+        </Attribute>
+```
+
 # Pydap and DAP4
 Pydap has new `dap4://opendap_url` scheme.
 However, Pydap seems completely broken for DAP4.
