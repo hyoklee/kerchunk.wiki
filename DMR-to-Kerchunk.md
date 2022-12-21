@@ -54,6 +54,8 @@ Kerchunk flattens it with full path name.
 
 # Dataset Chunking
 
+Conversion Algorithm: Divide `chunkPositionInArray` by `<dmrpp:chunkDimensionSizes>1 1023 2047</dmrpp:chunkDimensionSizes>`.
+
 ## DMR
 
 Chunk position increases by array index.
