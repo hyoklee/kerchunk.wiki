@@ -56,7 +56,7 @@ Kerchunk flattens it with full path name.
 
 ## DMR
 
-Chunk position increases by precise index.
+Chunk position increases by array index.
 ```xml
         <dmrpp:chunks compressionType="shuffle deflate" fillValue="-32768" byteOrder="LE">
             <dmrpp:chunkDimensionSizes>1 1023 2047</dmrpp:chunkDimensionSizes>
@@ -70,6 +70,7 @@ Chunk position increases by precise index.
 ## Kerchunk
 
 It repeats dataset name and file reference.
+Chunk position increases by 1.
 ```json
 "analysed_sst\/0.0.0":["20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5",40762,4083],
 "analysed_sst\/0.0.1":["20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5",44845,4083],
