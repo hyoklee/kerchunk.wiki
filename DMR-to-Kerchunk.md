@@ -41,3 +41,13 @@ Kerchunk defines them right after the file reference.
 ```json
 "int8_dset\/0.0.0":["filename.h5",340476109,5642]
 ```
+
+# Group
+
+## DMR
+
+DMR uses nested XML structure.
+
+## Kerchunk
+
+Kerchunk flattens it with full path name.
