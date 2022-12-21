@@ -24,7 +24,7 @@ Individual dataset defines it in a list after .zarray name and before offset/len
 ## DMR
 
 DRM defines it at the end using `dmrpp:chunks` tag inside an array type tag like `Int8`.
-```
+```xml
 <Int8 name="int8_dset">
   <Dim></Dim>
   <Attribute></Attribute>
