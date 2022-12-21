@@ -54,8 +54,6 @@ Kerchunk flattens it with full path name.
 
 # Dataset Chunking
 
-Conversion Algorithm: Divide `chunkPositionInArray` by `<dmrpp:chunkDimensionSizes>1 1023 2047</dmrpp:chunkDimensionSizes>`.
-
 ## DMR
 
 Chunk position increases by array index.
@@ -81,3 +79,7 @@ Chunk position increases by 1.
 ...
 "analysed_sst\/0.17.17":["20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5",347387114,11113]
 ```
+
+## Conversion Algorithm
+
+Divide `chunkPositionInArray` by `<dmrpp:chunkDimensionSizes>1 1023 2047</dmrpp:chunkDimensionSizes>`.
