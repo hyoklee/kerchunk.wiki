@@ -39,5 +39,5 @@ DRM defines them at the end using `dmrpp:chunks` tag inside an array type tag li
 
 Kerchunk defines them right after the file reference.
 ```json
-"dset\/0.0.0":["filename.h5",340476109,5642]
+"int8_dset\/0.0.0":["filename.h5",340476109,5642]
 ```
