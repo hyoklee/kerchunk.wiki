@@ -1,3 +1,11 @@
+This FAQ is based on Docker Hyrax.
+
+# How can I generate DMR++ from Hyrax on Docker?
+
+1. Copy local HDF5 files to `/tmp/dmrpp`.
+2. Run `ls /usr/share/hyrax` from Docker Desktop terminal for Hyrax image.
+3. You will see the HDF5 files from your local file. Run the script in [recipe](https://docs.opendap.org/index.php?title=DMR%2B%2B#Recipe:_Building_dmr++_files_using_a_Hyrax_docker_container).
+
 # Does DMR++ generator use hdf5_handler?
 
 [Yes](https://docs.opendap.org/index.php?title=DMR%2B%2B#Recipe:_Building_dmr++_files_using_a_Hyrax_docker_container.).
