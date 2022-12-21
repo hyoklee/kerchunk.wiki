@@ -6,4 +6,16 @@ HDF5 handler has `EnableCF=True` option by default in `/etc/bes/modules/h5.conf`
 The option suppresses group hierarchy.
 DMR++, created by the default `get_dmrpp` preserves the group hierarchy.
 
+# The -c option in `get_dmrpp` throws an error. Why?
 
+  If you use `-c /etc/bes/bes.conf` option, you will get an `unbalanced tags` error:
+
+```console
+#./write_dmrpp.sh
+target_dir: /usr/share/hyrax
+ Processing: /usr/share/hyrax/20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5
+infile_base: 20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5
+    bes_dir: /usr/share/hyrax
+     Output: /usr/share/hyrax/20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5.dmrpp
+std::exception: At line 14: The document contained unbalanced tags.
+```
