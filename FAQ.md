@@ -1,9 +1,9 @@
 # Does DMR++ generator use hdf5_handler?
 
-No. HDF5 handler has `EnableCF=True` option by default 
-and it suppresses group hierarchy.
-DMR++ preserves group hierarchy.
+[Yes](https://docs.opendap.org/index.php?title=DMR%2B%2B#Recipe:_Building_dmr++_files_using_a_Hyrax_docker_container.).
+However, without -c option in get_dmrpp, the EnableCF is turned off by default.
+HDF5 handler has `EnableCF=True` option by default in `/etc/bes/modules/h5.conf`.
+The option suppresses group hierarchy.
+DMR++, created by the default `get_dmrpp` preserves the group hierarchy.
 
-However, according to [this](
-https://docs.opendap.org/index.php?title=DMR%2B%2B#Building_dmr++_files_with_get_dmrpp),
-it uses HDF5 handler setting.
+
