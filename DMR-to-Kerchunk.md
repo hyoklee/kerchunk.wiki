@@ -15,8 +15,22 @@ dmrpp:href="file:///usr/share/hyrax/filename.h5"
 ## Kerchunk
 
 Individual dataset defines it in a list after .zarray name and before offset/length.
-```
+```json
 "dset\/0.0.0":["filename.h5",340476109,5642]
 ```
 
 # Offset/Length
+
+## DMR
+
+DRM defines it at the end using `dmrpp:chunks` tag inside an array type tag like `Int8`.
+```
+<Int8 name="int8_dset">
+  <Dim></Dim>
+  <Attribute></Attribute>
+                <dmrpp:chunks compressionType="shuffle deflate" fillValue="0" byteOrder="LE">
+                    <dmrpp:chunkDimensionSizes>10000</dmrpp:chunkDimensionSizes>
+                    <dmrpp:chunk offset="289148" nBytes="137" chunkPositionInArray="[0]"/>
+                </dmrpp:chunks>
+</Int8>
+```
