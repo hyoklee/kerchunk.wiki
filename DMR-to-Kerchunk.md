@@ -83,3 +83,17 @@ Chunk position increases by 1.
 ## Conversion Algorithm
 
 Divide `chunkPositionInArray` by `<dmrpp:chunkDimensionSizes>1 1023 2047</dmrpp:chunkDimensionSizes>`.
+
+# Attribute
+
+## DMR
+
+`_FillValue` is attribute.
+
+## Kerchunk
+
+`fill_value` is property of `.zarray`.
+
+```
+"analysed_sst\/.zarray":"{\"chunks\":[1,1023,2047],\"compressor\":{\"id\":\"zlib\",\"level\":7},\"dtype\":\"<i2\",\"fill_value\":-32768,\"filters\":[{\"elementsize\":2,\"id\":\"shuffle\"}],\"order\":\"C\",\"shape\":[1,17999,36000],\"zarr_format\":2}"
+```
