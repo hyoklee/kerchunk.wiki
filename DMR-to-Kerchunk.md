@@ -51,3 +51,30 @@ DMR uses nested XML structure.
 ## Kerchunk
 
 Kerchunk flattens it with full path name.
+
+# Dataset Chunking
+
+## DMR
+
+Chunk position increases by precise index.
+```xml
+        <dmrpp:chunks compressionType="shuffle deflate" fillValue="-32768" byteOrder="LE">
+            <dmrpp:chunkDimensionSizes>1 1023 2047</dmrpp:chunkDimensionSizes>
+            <dmrpp:chunk offset="40762" nBytes="4083" chunkPositionInArray="[0,0,0]"/>
+            <dmrpp:chunk offset="44845" nBytes="4083" chunkPositionInArray="[0,0,2047]"/>
+            <dmrpp:chunk offset="48928" nBytes="4083" chunkPositionInArray="[0,0,4094]"/>
+...
+            <dmrpp:chunk offset="347387114" nBytes="11113" chunkPositionInArray="[0,17391,34799]"/>
+```
+
+## Kerchunk
+
+It repeats dataset name and file reference.
+```json
+"analysed_sst\/0.0.0":["20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5",40762,4083],
+"analysed_sst\/0.0.1":["20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5",44845,4083],
+"analysed_sst\/0.0.2":["20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5",48928,4083],
+"analysed_sst\/0.0.3":["20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5",53011,4083],
+...
+"analysed_sst\/0.17.17":["20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5",347387114,11113]
+```
