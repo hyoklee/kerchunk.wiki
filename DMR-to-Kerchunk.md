@@ -92,6 +92,8 @@ Divide `chunkPositionInArray` by `<dmrpp:chunkDimensionSizes>1 1023 2047</dmrpp:
 
 Dimension has its own XML tag.
 
+DMR generates extra `build_dmrpp_metadata` attribute.
+
 ## Kerchunk
 
 `fill_value` is property of `.zarray`.
@@ -104,3 +106,8 @@ Dimensions are attributes.
 ```json
 "analysed_sst\/.zattrs":"{\"_ARRAY_DIMENSIONS\":[\"time\",\"lat\",\"lon\"]"
 ```
+
+## Conversion Algorithm
+
+* Remove `build_dmrpp_metadata` attribute.
+* Collect Dim tag and store it as a list.
