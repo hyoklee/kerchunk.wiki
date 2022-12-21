@@ -23,7 +23,7 @@ Individual dataset defines it in a list after .zarray name and before offset/len
 
 ## DMR
 
-DRM defines it at the end using `dmrpp:chunks` tag inside an array type tag like `Int8`.
+DRM defines them at the end using `dmrpp:chunks` tag inside an array type tag like `Int8`.
 ```xml
 <Int8 name="int8_dset">
   <Dim></Dim>
@@ -33,4 +33,11 @@ DRM defines it at the end using `dmrpp:chunks` tag inside an array type tag like
                     <dmrpp:chunk offset="289148" nBytes="137" chunkPositionInArray="[0]"/>
                 </dmrpp:chunks>
 </Int8>
+```
+
+## Kerchunk
+
+Kerchunk defines them right after the file reference.
+```json
+"dset\/0.0.0":["filename.h5",340476109,5642]
 ```
