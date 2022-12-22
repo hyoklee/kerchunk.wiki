@@ -39,3 +39,11 @@ Collect all chunk offset/length from `.zarray`s of same name.
 * Add `<dmrpp:chunks>` children from the collection.
 
 # Attribute
+
+Kerchunk has no type information for attribute value.
+DMR++ requires type.
+
+## Conversion Algorithm
+
+* Infer type from attribute value(s).
+* Put them under specific group or dataset XML tag.
