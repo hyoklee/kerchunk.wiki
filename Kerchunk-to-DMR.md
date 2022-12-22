@@ -16,6 +16,16 @@ Both do not have the notion of root group.
 ## Conversion Algorithm
 * For each `.zgroup`, split by '/' character and build XML tree.
 
+# Dimension
+
+Kerchunk has no notion of `<Dimension>`.
+
+## Conversion Algorithm
+
+* When `_ARRAY_DIMESIONS` has only one element and the element matches `.zarray` name,
+build <Dimiension>.
+* For all other cases, generate `<Dim>` from `_ARRAY_DIMENSIONS`.
+
 # Dataset
 
 Collect all chunk offset/length from `.zarray`s of same name. 
