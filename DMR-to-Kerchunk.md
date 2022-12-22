@@ -62,6 +62,7 @@ _1\"]}"
 
 * Ignore useless Dimensions.
   * Or preserve them as attributes under `zgroup`.
+* Drop path name from `Dim` and match `Dimension` to get `Dim`'s size.
  
 # Offset/Length
 
