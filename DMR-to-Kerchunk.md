@@ -110,4 +110,5 @@ Dimensions are attributes.
 ## Conversion Algorithm
 
 * Remove `build_dmrpp_metadata` attribute.
-* Collect Dim tag and store it as a list.
+* Collect `<Dim>` tag and store it as a list.
+* Convert value in `<Value>` into numbers if converter uses Python list.
