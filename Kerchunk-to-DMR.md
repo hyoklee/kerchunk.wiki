@@ -18,7 +18,7 @@ Both do not have the notion of root group.
 
 # Dimension
 
-Kerchunk has no notion of `<Dimension>`.
+Kerchunk doesn't have the notion of `<Dimension>`.
 
 ## Conversion Algorithm
 
