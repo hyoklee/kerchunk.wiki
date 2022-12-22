@@ -9,5 +9,10 @@ What if there's no `.zarray` in file?
 * If `.zarray` is available, use the reference file name for `<Dataset>`.
 Otherwsie, use the JSON file name for `<Dataset>`.
 
-# Offset/Length
+# Group
 
+Both do not have the notion of root group.
+
+# Dataset
+
+# Attribute
