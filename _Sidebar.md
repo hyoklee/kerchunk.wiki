@@ -1,3 +1,4 @@
-* [Kerchunk](Kerchunk)
-  * [Kerchunk Attributes](Kerchunk-Attributes)
-* [DMR++](DMR)
+News
+
+* [DMR++ to Kerchunk](DMR-to-Kerchunk)
+* [Kerchunk to DMR++](Kerchunk-to-DMR)
