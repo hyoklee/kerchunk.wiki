@@ -19,6 +19,27 @@ Individual dataset defines it in a list after .zarray name and before offset/len
 "dset\/0.0.0":["filename.h5",340476109,5642]
 ```
 
+# Dimension
+
+## DMR
+
+DMR++ has Dimension under group.
+```xml
+            <Group name="ColumnAmountNO2">
+                <Dimension name="nXtrack" size="60"/>
+                <Dimension name="nTimes" size="1644"/>
+                <Dimension name="nPolynomial" size="6"/>
+                <Dimension name="nTimesSmallPixel" size="10"/>
+                <Dimension name="nSmallPixelPointer" size="2"/>
+                <Dimension name="nSWLevels" size="35"/>
+                <Dimension name="Unlimited" size="18446744073709551615"/>
+```
+
+## Kerchunk
+
+Kerchunk doesn't have `Unlimited` dimension.
+
+
 # Offset/Length
 
 ## DMR
