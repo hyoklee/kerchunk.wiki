@@ -14,8 +14,13 @@ Otherwsie, use the JSON file name for `<Dataset>`.
 Both do not have the notion of root group.
 
 ## Conversion Algorithm
-* For each .zgroup, split by '/' character and build XML tree.
+* For each `.zgroup`, split by '/' character and build XML tree.
 
 # Dataset
+
+## Conversion Algorithm
+* Find a matching Group in the XML tree based on the `.zarray` name.
+* Use `dtype` to create one of array tag (e.g., `<Int8>`).
+* Map `fill_value` to `<Array>`.
 
 # Attribute
