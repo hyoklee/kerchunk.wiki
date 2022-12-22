@@ -23,7 +23,7 @@ Individual dataset defines it in a list after .zarray name and before offset/len
 
 ## DMR
 
-DMR++ has Dimension under group.
+DMR++ can have `Dimension` under group.
 ```xml
             <Group name="ColumnAmountNO2">
                 <Dimension name="nXtrack" size="60"/>
@@ -33,6 +33,14 @@ DMR++ has Dimension under group.
                 <Dimension name="nSmallPixelPointer" size="2"/>
                 <Dimension name="nSWLevels" size="35"/>
                 <Dimension name="Unlimited" size="18446744073709551615"/>
+```
+There is no corresponding 1-D dataset under `EnableCF=False`.
+
+`Dim` name has full path.
+```
+                    <Int16 name="CloudFractionStd">
+                        <Dim name="/HDFEOS/SWATHS/ColumnAmountNO2/nTimes"/>
+                        <Dim name="/HDFEOS/SWATHS/ColumnAmountNO2/nXtrack"/>
 ```
 
 ## Kerchunk
