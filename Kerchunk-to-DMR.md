@@ -13,6 +13,9 @@ Otherwsie, use the JSON file name for `<Dataset>`.
 
 Both do not have the notion of root group.
 
+## Conversion Algorithm
+* For each .zgroup, split by '/' character and build XML tree.
+
 # Dataset
 
 # Attribute
