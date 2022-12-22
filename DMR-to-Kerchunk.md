@@ -36,6 +36,8 @@ DMR++ can have `Dimension` under group.
 ```
 There is no corresponding 1-D dataset under `EnableCF=False`.
 
+The `Unlimited` is useless. No dataset uses it.
+
 `Dim` name has full path.
 ```
                     <Int16 name="CloudFractionStd">
