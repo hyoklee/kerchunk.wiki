@@ -18,9 +18,12 @@ Both do not have the notion of root group.
 
 # Dataset
 
+Collect all chunk offset/length from `.zarray`s of same name. 
+
 ## Conversion Algorithm
 * Find a matching Group in the XML tree based on the `.zarray` name.
 * Use `dtype` to create one of array tag (e.g., `<Int8>`).
 * Map `fill_value` to `<Array>`.
+* Add `<dmrpp:chunks>` children from the collection.
 
 # Attribute
