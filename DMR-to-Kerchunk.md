@@ -19,6 +19,18 @@ Individual dataset defines it in a list after .zarray name and before offset/len
 "dset\/0.0.0":["filename.h5",340476109,5642]
 ```
 
+# Group
+
+## DMR
+
+DMR uses nested XML structure.
+
+## Kerchunk
+
+Kerchunk flattens it with full path name.
+
+
+
 # Dimension
 
 ## DMR
@@ -64,9 +76,11 @@ _1\"]}"
   * Or preserve them as attributes under `zgroup`.
 * Drop path name from `Dim` and match `Dimension` to get `Dim`'s size.
  
-# Offset/Length
+# Dataset
 
-## DMR
+## Offset/Length
+
+### DMR
 
 DRM defines them at the end using `dmrpp:chunks` tag inside an array type tag like `Int8`.
 ```xml
@@ -80,26 +94,16 @@ DRM defines them at the end using `dmrpp:chunks` tag inside an array type tag li
 </Int8>
 ```
 
-## Kerchunk
+### Kerchunk
 
 Kerchunk defines them right after the file reference.
 ```json
 "int8_dset\/0.0.0":["filename.h5",340476109,5642]
 ```
 
-# Group
+## Chunking
 
-## DMR
-
-DMR uses nested XML structure.
-
-## Kerchunk
-
-Kerchunk flattens it with full path name.
-
-# Dataset Chunking
-
-## DMR
+### DMR
 
 Chunk position increases by array index.
 ```xml
@@ -112,7 +116,7 @@ Chunk position increases by array index.
             <dmrpp:chunk offset="347387114" nBytes="11113" chunkPositionInArray="[0,17391,34799]"/>
 ```
 
-## Kerchunk
+### Kerchunk
 
 It repeats dataset name and file reference.
 Chunk position increases by 1.
