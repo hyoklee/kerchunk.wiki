@@ -19,12 +19,14 @@ Both do not have the notion of root group.
 # Dimension
 
 Kerchunk doesn't have the notion of `<Dimension>`.
+The `shape` of `.zarray` is indepenent from `_ARRAY_DIMENSIONS` attributes.
 
 ## Conversion Algorithm
 
-* When `_ARRAY_DIMESIONS` has only one element and the element matches `.zarray` name,
-build <Dimiension>.
-* For all other cases, generate `<Dim>` from `_ARRAY_DIMENSIONS`.
+* Check `_ARRAY_DIMESIONS` list has members.
+  Check their order, names, and sizes match `.zarray` shape.
+  Build <Dimiension> if they are coherent.
+* Generate `<Dim>` from `_ARRAY_DIMENSIONS`.
 
 # Dataset
 
