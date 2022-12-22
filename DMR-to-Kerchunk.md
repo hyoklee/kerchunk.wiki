@@ -47,6 +47,14 @@ There is no corresponding 1-D dataset under `EnableCF=False`.
 
 Kerchunk doesn't have `Unlimited` dimension.
 
+Kerchunk uses `phony_dim_`*x*.
+```
+"HDFEOS\/SWATHS\/ColumnAmountNO2\/Data Fields\/Cloud\
+FractionStd\/.zattrs":"{\"MissingValue\":-32767,\"Offset\":0.0,\"ScaleFactor\":0.00\
+1,\"Title\":\"Effective cloud fraction precision\",\"UniqueFieldDefinition\":\"OMI-\
+Specific\",\"Units\":\"NoUnits\",\"_ARRAY_DIMENSIONS\":[\"phony_dim_0\",\"phony_dim\
+_1\"]}"
+```
 
 # Offset/Length
 
