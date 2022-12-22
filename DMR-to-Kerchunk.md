@@ -58,6 +58,11 @@ Specific\",\"Units\":\"NoUnits\",\"_ARRAY_DIMENSIONS\":[\"phony_dim_0\",\"phony_
 _1\"]}"
 ```
 
+## Conversion Algorithm
+
+* Ignore useless Dimensions.
+  * Or preserve them as attributes under `zgroup`.
+ 
 # Offset/Length
 
 ## DMR
