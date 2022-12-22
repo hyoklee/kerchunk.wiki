@@ -6,7 +6,8 @@
 What if there's no `.zarray` in file?
 
 ## Conversion Algorithm
-* Use the JSON file name inside `<Dataset>`.
+* If `.zarray` is available, use the reference file name for `<Dataset>`.
+Otherwsie, use the JSON file name for `<Dataset>`.
 
 # Offset/Length
 
