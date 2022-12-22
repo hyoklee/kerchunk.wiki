@@ -110,6 +110,6 @@ Dimensions are attributes.
 ## Conversion Algorithm
 
 * Remove `build_dmrpp_metadata` attribute.
-  * Or flatten it and keep it as top-level `.zattrs` if provenance matters.
+  * Or flatten it and keep it as a top-level `.zattrs` if provenance matters.
 * Collect `<Dim>` tag and store it as a list.
 * Convert value in `<Value>` into numbers if converter uses Python list.
