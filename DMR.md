@@ -105,3 +105,7 @@ KeyError: '_is_string_dtype'
 Pydap can't handle 3D dataset with unlimited dimension `analysed_sst`.
 
 ```ValueError: buffer size must be a multiple of element size```
+
+# Future Work
+
+Implement DMR++ handler for Pydap server. Then, users can also read data directly from S3 like Kerchunk using the same code base.
