@@ -50,13 +50,17 @@ There is no corresponding 1-D dataset under `EnableCF=False`.
 
 The `Unlimited` is useless. No dataset uses it.
 
-`Dim` name has full path.
+`Dim` name has full path.  
 ```
                     <Int16 name="CloudFractionStd">
                         <Dim name="/HDFEOS/SWATHS/ColumnAmountNO2/nTimes"/>
                         <Dim name="/HDFEOS/SWATHS/ColumnAmountNO2/nXtrack"/>
 ```
 
+`EnableCF=true` shortens it but it still has `/` at the beginning.
+```
+        <Dim name="/nTimes"/>
+```
 ## Kerchunk
 
 Kerchunk doesn't have `Unlimited` dimension.
