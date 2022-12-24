@@ -146,6 +146,8 @@ Divide `chunkPositionInArray` by `<dmrpp:chunkDimensionSizes>1 1023 2047</dmrpp:
 Dimension has its own XML tag.
 
 DMR generates extra `build_dmrpp_metadata` attribute.
+This attribute can set a strategy for Kerchunk conversion program
+when`EnableCF` is `true` (e.g., `<Dimension>` and `<Map>` processing).
 
 ## Kerchunk
 
