@@ -37,3 +37,7 @@ and doesn't repeat the same dataset name from the previous file.
 * /HDFEOS INFORMATION/ArchivedMetadata.0: ```IndexError: too many indices for array; expected 0, got 1```
 
 
+# Future Work
+
+Once [NCZarr](NCZarr.md) can handle Kerchunk,
+Hyrax netcdf_handler can replace dmrpp_handler.
