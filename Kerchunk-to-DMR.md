@@ -53,3 +53,4 @@ DMR++ requires type.
 
 * Infer type from attribute value(s).
 * Put them under specific group or dataset XML tag.
+* Generate full `Core/StructMetadata` content if `EnableCF` option is true.
