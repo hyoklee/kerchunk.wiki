@@ -18,8 +18,10 @@ Both do not have the notion of root group.
 
 # Dimension
 
-Kerchunk doesn't have the notion of `<Dimension>`.
+Kerchunk doesn't have the notion of DMR++ `<Dimension>`.
 The `shape` of `.zarray` is indepenent from `_ARRAY_DIMENSIONS` attributes.
+The content of`<Dimension>` doesn't have to match `<Dim>`.
+`<Dim>` starts with `/`, `<Dimension>` doest not regardless of `EnableCF` option.
 
 ## Conversion Algorithm
 
