@@ -31,7 +31,7 @@ The content of`<Dimension>` doesn't have to match `<Dim>`.
 
 * Check `_ARRAY_DIMESIONS` list has members.
   Check their order, names, and sizes match `.zarray` shape.
-  Build <Dimiension> if they are coherent.
+  Build `<Dimiension>` entries if they are coherent and not `phony`.
 * Generate `<Dim>` from `_ARRAY_DIMENSIONS`.
 
 # Dataset
