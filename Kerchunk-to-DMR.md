@@ -45,6 +45,8 @@ If the values are `null`, don't map.
 
 `"fill_value":null` maps to a default smallest value. E.g.,`<dmrpp:chunks fillValue="-2147483647"`.
 
+You can't get offset/length information from `"time\/0":"base64:kLNIKA=="`.
+
 ## Conversion Algorithm
 * Find a matching Group in the XML tree based on the `.zarray` name.
 * Use `dtype` to create one of array tag (e.g., `<Int8>`).
