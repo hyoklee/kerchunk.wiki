@@ -15,13 +15,17 @@ Both do not have the notion of root group.
 
 ## Conversion Algorithm
 * For each `.zgroup`, split by '/' character and build XML tree.
+* Remove group hierarchy if `EnableCF` option is true.
+** Add `fullnamepath` attribute under the dataset.
 
 # Dimension
 
 Kerchunk doesn't have the notion of DMR++ `<Dimension>`.
 The `shape` of `.zarray` is indepenent from `_ARRAY_DIMENSIONS` attributes.
+
 The content of`<Dimension>` doesn't have to match `<Dim>`.
-`<Dim>` starts with `/`, `<Dimension>` doest not regardless of `EnableCF` option.
+`<Dim>` starts with `/`, `<Dimension>` doest not.
+`EnableCF` option doesn't matter.
 
 ## Conversion Algorithm
 
