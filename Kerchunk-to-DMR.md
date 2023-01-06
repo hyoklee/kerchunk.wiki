@@ -40,7 +40,7 @@ Collect all chunk offset/length from `.zarray`s of same name.
 
 Combine compressor and filters into one.
 `"compressor\":{\"id\":\"zlib\",\"level\":7}` maps to `<dmrpp:chunks compressionType="deflate"`
-`\"filters\":[{\"elementsize\":2,\"id\":\"shuffle\"}] maps to `<dmrpp:chunks compressionType="shuffle"`
+`\"filters\":[{\"elementsize\":2,\"id\":\"shuffle\"}]` maps to `<dmrpp:chunks compressionType="shuffle"`
 
 
 ## Conversion Algorithm
