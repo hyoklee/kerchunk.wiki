@@ -43,6 +43,7 @@ Collect all chunk offset/length from `.zarray`s of same name.
 * Use `dtype` to create one of array tag (e.g., `<Int8>`).
 * Map `fill_value` to `<Array>`.
 * Add `<dmrpp:chunks>` children from the collection.
+* Ignore numbers after `|S` for string `dtype`.
 * `<String>` dataset fill value must be `<dmrpp:chunks fillValue="unsupported-string">`
 * Change special characters in `.zarray` name to `_` if `EnableCF` option is true.
 
