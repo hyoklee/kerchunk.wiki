@@ -41,7 +41,9 @@ Collect all chunk offset/length from `.zarray`s of same name.
 Combine compressor and filters into one.
 * `"compressor\":{\"id\":\"zlib\",\"level\":7}` maps to `<dmrpp:chunks compressionType="deflate"`
 * `\"filters\":[{\"elementsize\":2,\"id\":\"shuffle\"}]` maps to `<dmrpp:chunks compressionType="shuffle"`
+If the values are `null`, don't map.
 
+\`"fill_value":null\` maps to a default smallest value. E.g.,`<dmrpp:chunks fillValue="-2147483647"`.
 
 ## Conversion Algorithm
 * Find a matching Group in the XML tree based on the `.zarray` name.
