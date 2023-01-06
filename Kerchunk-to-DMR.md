@@ -48,6 +48,8 @@ Combine compressor and filters into one.
 * Use `dtype` to create one of array tag (e.g., `<Int8>`).
 * Map `fill_value` to `<Array>`.
 * Add `<dmrpp:chunks>` children from the collection.
+* Ignore `elementsize` in `filters`. (I think value 2 is a bug since there is only 1.)
+* Ignore `level` for `zlib` in `compressor`.
 * Ignore numbers after `|S` for string `dtype`.
 * `<String>` dataset fill value must be `<dmrpp:chunks fillValue="unsupported-string">`
 * Change special characters in `.zarray` name to `_` if `EnableCF` option is true.
