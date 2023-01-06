@@ -44,7 +44,7 @@ Collect all chunk offset/length from `.zarray`s of same name.
 * Map `fill_value` to `<Array>`.
 * Add `<dmrpp:chunks>` children from the collection.
 * `<String>` dataset fill value must be `<dmrpp:chunks fillValue="unsupported-string">`
-* Change special characters to `_` if `EnableCF` option is true.
+* Change special characters in `.zarray` name to `_` if `EnableCF` option is true.
 
 # Attribute
 
