@@ -16,7 +16,7 @@ Both do not have the notion of root group.
 ## Conversion Algorithm
 * For each `.zgroup`, split by '/' character and build XML tree.
 * Remove group hierarchy if `EnableCF` option is true.
-** Add `fullnamepath` attribute under the dataset.
+  * Add `fullnamepath` attribute under the dataset.
 
 # Dimension
 
