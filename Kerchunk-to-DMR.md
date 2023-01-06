@@ -43,6 +43,7 @@ Collect all chunk offset/length from `.zarray`s of same name.
 * Use `dtype` to create one of array tag (e.g., `<Int8>`).
 * Map `fill_value` to `<Array>`.
 * Add `<dmrpp:chunks>` children from the collection.
+* `<String>` dataset fill value must be `<dmrpp:chunks fillValue="unsupported-string">`
 
 # Attribute
 
@@ -54,3 +55,4 @@ DMR++ requires type.
 * Infer type from attribute value(s).
 * Put them under specific group or dataset XML tag.
 * Generate full `Core/StructMetadata` content if `EnableCF` option is true.
+
