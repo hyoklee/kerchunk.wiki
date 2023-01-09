@@ -141,6 +141,7 @@ Chunk position increases by 1.
 ## Unsupported String
 
 ### DMR
+
 The `ancillary_data/version` in ATL08 has a weird value.
 
 ```
@@ -148,6 +149,13 @@ The `ancillary_data/version` in ATL08 has a weird value.
             <dmrpp:compact>MDEgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA=</dmrpp:compact>
             <dmrpp:FixedLengthStringArray string_length="80" pad="null_pad"/>
 ```
+
+HDF5 handler returns the correct value.
+```
+Dataset: ATL08_20181014084920_02400109_003_01.h5
+/ancillary_data_version, "01                                                                              "
+```
+
 
 ### Kerchunk
 
