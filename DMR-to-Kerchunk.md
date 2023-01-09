@@ -138,11 +138,12 @@ Chunk position increases by 1.
 "analysed_sst\/0.17.17":["20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5",347387114,11113]
 ```
 
-## Unsupported String
+## Compact String
 
 ### DMR
 
 The `ancillary_data/version` in ATL08 has [base64-encoded](https://www.base64decode.org) value.
+`fillValue` is `unsupported-string`.
 
 ```
             <dmrpp:chunks fillValue="unsupported-string"/>
@@ -166,11 +167,22 @@ Kerchunk has value `1`. Both HDFView and h5dump report `01`.
 ```
 
 The `/ancillary_data/release` has value `3`. h5dump reports `003`.
+```
+"ancillary_data\/release\/.zarray":"{\"chunks\":[1],\"compressor\":null,\"dtype\":\"|S80\",\"fill_value\":null,\"filters\":null,\"order\":\"C\",\"shape\":[1],\"zarr_format\":2}","ancillary_data\/release\/0":"3"
+```
+
+`fill_value` is `null`.
 
 ## Conversion Algorithm
 
 Divide `chunkPositionInArray` by `<dmrpp:chunkDimensionSizes>1 1023 2047</dmrpp:chunkDimensionSizes>`.
 Add an option to put values directly for small chunks. (This will require reading HDF5 file from DMRPP.)
+
+## Questions
+
+* Is `unsupported_characters` = `null` always?
+* Is `order:C` in Kerchunk required?
+
 
 # Attribute
 
