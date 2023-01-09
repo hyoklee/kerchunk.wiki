@@ -45,7 +45,7 @@ If the values are `null`, don't map.
 
 `"fill_value":null` maps to a default smallest value. E.g.,`<dmrpp:chunks fillValue="-2147483647"`.
 
-You can't get offset/length information from `"time\/0":"base64:kLNIKA=="`.
+You can't get offset/length information from `"time\/0":"base64:kLNIKA=="` in [20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5.json](https://github.com/hyoklee/kerchunk/blob/main/data/20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5.json).
 
 ## Conversion Algorithm
 * Find a matching Group in the XML tree based on the `.zarray` name.
