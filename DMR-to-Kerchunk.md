@@ -105,6 +105,11 @@ Kerchunk defines them right after the file reference.
 "int8_dset\/0.0.0":["filename.h5",340476109,5642]
 ```
 
+Kerchunk can have `base64:` value for shape `[0]` dataset.
+```
+"ancillary_data\/atlas_sdp_gps_epoch\/0":"base64:AACAJA\/d0UE="
+```
+
 ## Chunking
 
 ### DMR
