@@ -50,6 +50,8 @@ You can't get offset/length information from `"time\/0":"base64:kLNIKA=="` in [2
 /time
 [675853200]
 ```
+The [inline_threshold](https://github.com/fsspec/kerchunk/blob/main/kerchunk/hdf.py#L51) must be 0.
+
 
 ## Conversion Algorithm
 * Find a matching Group in the XML tree based on the `.zarray` name.
