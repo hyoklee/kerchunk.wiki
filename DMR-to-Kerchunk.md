@@ -160,6 +160,7 @@ Dataset: ATL08_20181014084920_02400109_003_01.h5
 /ancillary_data_version, "01                                                                              "
 ```
 
+The `fillValue` is 0 for numerical type.
 ```xml
     <Int32 name="ancillary_data_end_rgt">
         <Dim name="/FakeDim0"/>
