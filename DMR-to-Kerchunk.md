@@ -138,7 +138,10 @@ Chunk position increases by 1.
 "analysed_sst\/0.17.17":["20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5",347387114,11113]
 ```
 
-## Compact String
+## Compact
+
+Compact dataset needs special attention.
+DMR encodes the value in base64.
 
 ### DMR
 
@@ -157,6 +160,13 @@ Dataset: ATL08_20181014084920_02400109_003_01.h5
 /ancillary_data_version, "01                                                                              "
 ```
 
+```xml
+    <Int32 name="ancillary_data_end_rgt">
+        <Dim name="/FakeDim0"/>
+        <dmrpp:chunks fillValue="0"/>
+        <dmrpp:compact>8AAAAA==</dmrpp:compact>
+    </Int32>
+```
 
 ### Kerchunk
 
@@ -172,6 +182,11 @@ The `/ancillary_data/release` has value `3`. h5dump reports `003`.
 ```
 
 `fill_value` is `null`.
+
+```json
+"ancillary_data\/end_rgt\/.zarray":"{\"chunks\":[1],\"compressor\":null,\"dtype\":\"<i4\",\"fill_value\":null,\"filters\":null,\"order\":\"C\",\"shape\":[1],\"zarr_format\":2}","ancillary_data\/end_rgt\/0":"base64:8AAAAA=="
+"ancillary_data\/start_delta_time\/.zarray":"{\"chunks\":[1],\"compressor\":null,\"dtype\":\"<f8\",\"fill_value\":null,\"filters\":null,\"order\":\"C\",\"shape\":[1],\"zarr_format\":2}","ancillary_data\/start_delta_time\/0":"base64:wN6tkZeYd0E="
+```
 
 ## Conversion Algorithm
 
