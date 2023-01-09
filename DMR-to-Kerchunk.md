@@ -142,7 +142,7 @@ Chunk position increases by 1.
 
 ### DMR
 
-The `ancillary_data/version` in ATL08 has a weird value.
+The `ancillary_data/version` in ATL08 has [base64-encoded](https://www.base64decode.org) value.
 
 ```
             <dmrpp:chunks fillValue="unsupported-string"/>
