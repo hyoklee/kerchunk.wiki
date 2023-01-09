@@ -170,6 +170,7 @@ The `/ancillary_data/release` has value `3`. h5dump reports `003`.
 ## Conversion Algorithm
 
 Divide `chunkPositionInArray` by `<dmrpp:chunkDimensionSizes>1 1023 2047</dmrpp:chunkDimensionSizes>`.
+Add an option to put values directly for small chunks. (This will require reading HDF5 file from DMRPP.)
 
 # Attribute
 
