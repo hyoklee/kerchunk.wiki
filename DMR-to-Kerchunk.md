@@ -151,11 +151,13 @@ The `ancillary_data/version` in ATL08 has a weird value.
 
 ### Kerchunk
 
-Kerchunk has value "1".
+Kerchunk has value `1`. Both HDFView and h5dump report `01`.
 
 ```
 "ancillary_data\/version\/0":"1"
 ```
+
+The `/ancillary_data/release` has value `3`. h5dump reports `003`.
 
 ## Conversion Algorithm
 
