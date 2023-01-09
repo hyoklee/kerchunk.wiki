@@ -138,6 +138,25 @@ Chunk position increases by 1.
 "analysed_sst\/0.17.17":["20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5",347387114,11113]
 ```
 
+## Unsupported String
+
+### DMR
+The `ancillary_data/version` in ATL08 has a weird value.
+
+```
+            <dmrpp:chunks fillValue="unsupported-string"/>
+            <dmrpp:compact>MDEgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA=</dmrpp:compact>
+            <dmrpp:FixedLengthStringArray string_length="80" pad="null_pad"/>
+```
+
+### Kerchunk
+
+Kerchunk has value "1".
+
+```
+"ancillary_data\/version\/0":"1"
+```
+
 ## Conversion Algorithm
 
 Divide `chunkPositionInArray` by `<dmrpp:chunkDimensionSizes>1 1023 2047</dmrpp:chunkDimensionSizes>`.
