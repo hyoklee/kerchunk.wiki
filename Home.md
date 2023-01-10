@@ -41,15 +41,14 @@ We also studied the feasibility of interoperability with OPeNDAP Hyrax DMR++.
  It has many issues with NASA HDF5/netCDF-4 data products.
  See [Kerchunk](Kerchunk) for the details.
  
- Reading NASA data through Zarr/xarray also has many interoperability issues.
+ Reading NASA data through (nc)Zarr/xarray/ also has some interoperability issues.
  For example, a [DataTree](https://github.com/xarray-contrib/datatree) 
- reports error in reading a NASA HDF5 data product.
+ reports an error in reading a NASA HDF5 data product.
  See [DataTree](DataTree) for the details.
 
 ### DMR++
-
-  See [DMR++](DMR)
-
-
-
-
+  
+ The [dmrpp_handler](https://github.com/OPENDAP/bes/tree/master/modules/dmrpp_module) 
+ can serve NASA HDF5 data robustly.
+ However, [pydap](https://github.com/pydap/pydap) client has some issues.
+ See [DMR++](DMR) for the details.
