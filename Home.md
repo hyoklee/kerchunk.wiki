@@ -1,6 +1,5 @@
 # Kerchunk Study
 
-
 ## Table of Contents
 
 [Introduction](#introduction)
@@ -41,6 +40,11 @@ We also studied the feasibility of interoperability with OPeNDAP Hyrax DMR++.
  The Kerchunk development is still active.
  It has many issues with NASA HDF5/netCDF-4 data products.
  See [Kerchunk](Kerchunk) for the details.
+ 
+ Reading NASA data through Zarr/xarray also has many interoperability issues.
+ For example, a [DataTree](https://github.com/xarray-contrib/datatree) 
+ reports error in reading a NASA HDF5 data product.
+ See [DataTree](DataTree) for the details.
 
 ### DMR++
 
