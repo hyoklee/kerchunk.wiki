@@ -37,7 +37,7 @@ OPeNDAP Hyrax DMR++.
  
  Although the basic idea is same, 
  there are a few differences between them.
- The following table describes key differences.
+ The following table summarizes key differences.
  
 | Workflow | Kerchunk | OPeNDAP |
 | -------- | -------- | ------- |
@@ -49,12 +49,13 @@ OPeNDAP Hyrax DMR++.
 | subchunk | Yes | n/a |
 
  The Kerchunk development is still active.
- It has many issues with NASA HDF5/netCDF-4 data products.
+ It has some issues with NASA HDF5/netCDF-4 data products.
  See [Kerchunk](Kerchunk) for the details.
  
- Reading NASA data through (nc)Zarr/xarray/ also has some interoperability 
+ Reading NASA data through (nc)Zarr/xarray also has some interoperability 
  issues.
- For example, a [DataTree](https://github.com/xarray-contrib/datatree) 
+ For example, an xarray-based 
+ [DataTree](https://github.com/xarray-contrib/datatree) 
  reports an error in reading a NASA HDF5 data product.
  See [DataTree](DataTree) for the details.
  Unidata [ncZarr](https://docs.unidata.ucar.edu/nug/current/nczarr_head.html) 
@@ -62,17 +63,17 @@ OPeNDAP Hyrax DMR++.
  
 ### DMR++
   
- The [dmrpp_handler](https://github.com/OPENDAP/bes/tree/master/modules/dmrpp_module) 
- can serve NASA HDF5 data robustly.
+ The [dmrpp_module](https://github.com/OPENDAP/bes/tree/master/modules/dmrpp_module) 
+ can serve NASA HDF5 data products robustly.
  However, [pydap](https://github.com/pydap/pydap) client has some issues.
  See [DMR++](DMR) for the details.
 
-### Kerchunk to DMR++
+### DMR++ to Kerchunk
 
   We studied the feasibility of converting Kerchunk to DMR++.
   See [DMR++ to Kerchunk](DMR-to-Kerchunk) for the details.
   
-### DMR++ to Kerchunk
+### Kerchunk to DMR++
 
   We also studied the feasibility of converting Kerchunk to DMR++.
   See [Kerchunk to DMR++](Kerchunk-to-DMR) for the details.

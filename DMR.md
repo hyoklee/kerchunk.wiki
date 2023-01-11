@@ -1,8 +1,13 @@
-Use Docker to generate DMR++.
+# DMR++ Generation
 
-# build_dmrpp_generator Attribute
-DMR++ has an extra attribute `build_dmrpp_metadata`
-that the original file doesn't have.
+  We used 
+[Hyrax Docker](https://docs.opendap.org/index.php?title=DMR%2B%2B#Recipe:_Building_dmr++_files_using_a_Hyrax_docker_container.) 
+to generate DMR++.
+
+# `build_dmrpp_metadata` Attribute
+
+  DMR++ has an extra attribute `build_dmrpp_metadata`
+that the original HDF5 file doesn't have.
 DMR++ `Attribute` type can be `Container`, which Kerchunk doesn't support.
 
 ```xml
@@ -18,9 +23,9 @@ DMR++ `Attribute` type can be `Container`, which Kerchunk doesn't support.
         </Attribute>
 ```
 
-
 # Pydap and DAP4
-Pydap has new `dap4://opendap_url` scheme.
+
+  Pydap has new `dap4://opendap_url` scheme.
 However, Pydap seems completely broken for DAP4.
 
 ## Bogus DAP2 Request
@@ -72,7 +77,6 @@ VNP09A1.A2015257.h29v11.001.2016221164845.h5
 /HDFEOS_INFORMATION/StructMetadata_0
 ```
 
-
 ## Dimension as Dataset
 
 Pydap generates extra dataset from DMR++ `<Dimension>`. DDS doesn't have it.
@@ -110,4 +114,11 @@ Pydap can't handle 3D dataset with unlimited dimension `analysed_sst`.
 
 # Future Work
 
-Implement DMR++ handler for Pydap server. Then, users can also read data directly from S3 like Kerchunk using the same code base.
+Implement a pure and robust Python DMR++ reader.
+Then, users can read HDF5 data directly from AWS S3 
+using the DMR++ reader like Kerchunk without relying on 
+[h5py](https://www.h5py.org).
+
+Then, implement DMR++
+[handler for Pydap server](https://www.pydap.org/en/latest/handlers.html) 
+in Python using the Python DMR++ reader. 
