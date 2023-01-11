@@ -8,21 +8,32 @@
 
 [DMR++](#dmr)
 
+[Kerchunk to DMR++](#kerchunk-to-dmr)
+
+[DMR++ to Kerchunk](#dmr-to-kerchunk)
+
+
 ### Introduction
 
   This Wiki is for documenting the Kerchunk Study.
 We studied the Kerchunk using a few sample NASA Earthdata HDF5 files.
-We also studied the feasibility of interoperability with OPeNDAP Hyrax DMR++.
+We also studied the feasibility of converting Kerchunk to and from 
+OPeNDAP Hyrax DMR++.
+
 
 ### Kerchunk
 
- Kerchunk is a derivative work based on
+ Kerchunk is a derived work based on
  [RFC 7233](https://www.rfc-editor.org/rfc/rfc7233) (2014),
  [HDF4 File Content Map Writer](https://www.slideshare.net/HDFEOS/utilizing-hdf4-file-content-maps-for-the-cloud-computing) (2016), 
  and [Cloudydap](https://github.com/OPENDAP/cloudydap/wiki) (2017).
  
  Thus, it has many similarities with OPeNDAP Hyrax DMR++ 
  that the Cloudydap project produced.
+ Both rely on HDF5 API calls to get offset/length information.
+ Kerchunk obtains such information through high-level 
+ [h5py](https://github.com/fsspec/kerchunk/blob/main/kerchunk/hdf.py#L505) 
+ Python calls.
  
  Although the basic idea is same, 
  there are a few differences between them.
@@ -30,25 +41,39 @@ We also studied the feasibility of interoperability with OPeNDAP Hyrax DMR++.
  
 | Workflow | Kerchunk | OPeNDAP |
 | -------- | -------- | ------- |
-| source   | HDF5/netCDF/grib/fits | HDF5    |
-| language | Python	  | C/C++   |
-| conversion | zarr   |	dmr++   |
-| output  | json | xml |
-| aggregation  | fsspec+multizarr API |	NcML |
+| source | HDF5/netCDF/grib/fits | HDF5 |
+| language | Python | C/C++ |
+| conversion | zarr | dmr++ |
+| output | json | xml |
+| aggregation | fsspec+multizarr API | NcML |
 | subchunk | Yes | n/a |
 
  The Kerchunk development is still active.
  It has many issues with NASA HDF5/netCDF-4 data products.
  See [Kerchunk](Kerchunk) for the details.
  
- Reading NASA data through (nc)Zarr/xarray/ also has some interoperability issues.
+ Reading NASA data through (nc)Zarr/xarray/ also has some interoperability 
+ issues.
  For example, a [DataTree](https://github.com/xarray-contrib/datatree) 
  reports an error in reading a NASA HDF5 data product.
  See [DataTree](DataTree) for the details.
-
+ Unidata [ncZarr](https://docs.unidata.ucar.edu/nug/current/nczarr_head.html) 
+ can't read Kerchunk file.
+ 
 ### DMR++
   
  The [dmrpp_handler](https://github.com/OPENDAP/bes/tree/master/modules/dmrpp_module) 
  can serve NASA HDF5 data robustly.
  However, [pydap](https://github.com/pydap/pydap) client has some issues.
  See [DMR++](DMR) for the details.
+
+### Kerchunk to DMR++
+
+  We studied the feasibility of converting Kerchunk to DMR++.
+  See [DMR++ to Kerchunk](DMR-to-Kerchunk) for the details.
+  
+### DMR++ to Kerchunk
+
+  We also studied the feasibility of converting Kerchunk to DMR++.
+  See [Kerchunk to DMR++](Kerchunk-to-DMR) for the details.
+  
