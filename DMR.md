@@ -23,10 +23,10 @@ DMR++ `Attribute` type can be `Container`, which Kerchunk doesn't support.
         </Attribute>
 ```
 
-# Pydap and DAP4
+# pydap and DAP4
 
-  Pydap has new `dap4://opendap_url` scheme.
-However, Pydap seems completely broken for DAP4.
+  pydap has new `dap4://opendap_url` scheme.
+However, pydap seems completely broken for DAP4.
 
 ## Bogus DAP2 Request
 
@@ -45,7 +45,8 @@ Please report this to support@opendap.org";
 ## Large Dataset with Unlimited Dimension
 
 Reading a variable `analysed_sst` through `dap4://` hangs 
-for `20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5.dmrpp` dataset.
+for `20020602090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.h5.dmrpp` 
+dataset.
 The variable has 1x17999x36000 shape. 
 Hyrax produces 4.5G CVS without any issue although it takes 10+ minutes.
 
@@ -79,7 +80,7 @@ VNP09A1.A2015257.h29v11.001.2016221164845.h5
 
 ## Dimension as Dataset
 
-Pydap generates extra dataset from DMR++ `<Dimension>`. DDS doesn't have it.
+pydap generates extra dataset from DMR++ `<Dimension>`. DDS doesn't have it.
 
 ### AMSR_2_L3_DailySnow_P00_20160831.he5.h5.dmrpp
 ```
@@ -106,9 +107,9 @@ Traceback (most recent call last):
     return self.attributes[attr]
 KeyError: '_is_string_dtype'
 ```
-# Pydap and DAP2
+# pydap and DAP2
 
-Pydap can't handle 3D dataset with unlimited dimension `analysed_sst`.
+pydap can't handle 3D dataset with unlimited dimension `analysed_sst`.
 
 ```ValueError: buffer size must be a multiple of element size```
 
@@ -120,5 +121,5 @@ using the DMR++ reader like Kerchunk without relying on
 [h5py](https://www.h5py.org).
 
 Then, implement DMR++
-[handler for Pydap server](https://www.pydap.org/en/latest/handlers.html) 
+[handler for pydap server](https://www.pydap.org/en/latest/handlers.html) 
 in Python using the Python DMR++ reader. 
