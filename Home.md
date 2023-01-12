@@ -65,8 +65,12 @@ OPeNDAP Hyrax DMR++.
   
  The [dmrpp_module](https://github.com/OPENDAP/bes/tree/master/modules/dmrpp_module) 
  can serve NASA HDF5 data products robustly.
- However, [pydap](https://github.com/pydap/pydap) client has some issues.
- See [DMR++](DMR) for the details.
+However, [pydap](https://github.com/pydap/pydap) client has some issues.
+See [DMR++](DMR) for the details.
+ 
+ OPeNDAP Hyrax provides a few options that can affect DMR++ output.
+One important option is `EnableCF`.
+See [DMR-CF](DMR-CF) for the details.
 
 ### DMR++ to Kerchunk
 
