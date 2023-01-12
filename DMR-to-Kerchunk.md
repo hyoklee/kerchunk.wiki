@@ -35,7 +35,7 @@ Kerchunk flattens it with full path name.
 
 ## Conversion Algorithm
 
-* Keep track of paraent group names.
+* Keep track of parent group names.
 * Concatenate them using `\/`.
 * Use the concatenated value as `.zgroup` prefix.
 

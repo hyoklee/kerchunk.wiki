@@ -11,7 +11,7 @@ DMR++ always requires a file name.
 
 ## Conversion Algorithm
 * If `.zarray` is available, use the reference file name for `<Dataset>`.
-Otherwsie, use the JSON file name for `<Dataset>`.
+Otherwise, use the JSON file name for `<Dataset>`.
 
 # Group
 
@@ -25,17 +25,17 @@ Both do not have the notion of root group.
 # Dimension
 
 Kerchunk doesn't have the notion of DMR++ `<Dimension>`.
-The `shape` of `.zarray` is indepenent from `_ARRAY_DIMENSIONS` attributes.
+The `shape` of `.zarray` is independent from `_ARRAY_DIMENSIONS` attributes.
 
 The content of`<Dimension>` doesn't have to match `<Dim>`.
-`<Dim>` starts with `/`, `<Dimension>` doest not.
+`<Dim>` starts with `/`, `<Dimension>` does not.
 `EnableCF` option doesn't matter.
 
 ## Conversion Algorithm
 
 * Check `_ARRAY_DIMESIONS` list has members.
   Check their order, names, and sizes match `.zarray` shape.
-  Build `<Dimiension>` entries if they are coherent and not `phony`.
+  Build `<Dimension>` entries if they are coherent and not `phony`.
 * Generate `<Dim>` from `_ARRAY_DIMENSIONS`.
 
 # Dataset
