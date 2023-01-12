@@ -43,11 +43,11 @@ OPeNDAP Hyrax [DMR++](https://docs.opendap.org/index.php?title=DMR%2B%2B).
  there are a few differences between them.
  The following table summarizes key differences.
  
-| Workflow | Kerchunk | OPeNDAP |
+| Workflow | Kerchunk | DMR++ |
 | -------- | -------- | ------- |
 | source | HDF5/netCDF/grib/fits | HDF5 |
 | language | Python | C/C++ |
-| conversion | zarr | dmr++ |
+| schema | zarr v2 | dmrpp/1.0.0 |
 | output | json | xml |
 | aggregation | fsspec+multizarr API | NcML |
 | subchunk | Yes | n/a |
