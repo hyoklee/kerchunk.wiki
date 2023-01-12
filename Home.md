@@ -16,16 +16,17 @@
 ### Introduction
 
   This Wiki is for documenting the Kerchunk Study.
-We studied the Kerchunk using a few sample NASA Earthdata HDF5 files.
+We studied the [Kerchunk](https://fsspec.github.io/kerchunk/) 
+using a few sample NASA Earthdata HDF5 files.
 We also studied the feasibility of converting Kerchunk to and from 
-OPeNDAP Hyrax DMR++.
+OPeNDAP Hyrax [DMR++](https://docs.opendap.org/index.php?title=DMR%2B%2B).
 
 
 ### Kerchunk
 
  Kerchunk is a derived work based on
- [RFC 7233](https://www.rfc-editor.org/rfc/rfc7233) (2014),
- [HDF4 File Content Map Writer](https://www.slideshare.net/HDFEOS/utilizing-hdf4-file-content-maps-for-the-cloud-computing) (2016), 
+ [Hypertext Transfer Protocol (HTTP/1.1): Range Requests](https://www.rfc-editor.org/rfc/rfc7233) (2014),
+ [Utilizing HDF4 File Content Maps for the Cloud Computing](https://www.slideshare.net/HDFEOS/utilizing-hdf4-file-content-maps-for-the-cloud-computing) (2016), 
  and [Cloudydap](https://github.com/OPENDAP/cloudydap/wiki) (2017).
  
  Thus, it has many similarities with OPeNDAP Hyrax DMR++ 
@@ -70,7 +71,7 @@ See [DMR++](DMR) for the details.
  
  OPeNDAP Hyrax provides a few options that can affect DMR++ output.
 One important option is `EnableCF`.
-See [DMR-CF](DMR-CF) for the details.
+See [DMR++-CF](DMR-CF) for the details.
 
 ### DMR++ to Kerchunk
 
