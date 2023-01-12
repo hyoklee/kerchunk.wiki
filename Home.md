@@ -35,6 +35,9 @@ OPeNDAP Hyrax [DMR++](https://docs.opendap.org/index.php?title=DMR%2B%2B).
  Kerchunk obtains such information through high-level 
  [h5py](https://github.com/fsspec/kerchunk/blob/main/kerchunk/hdf.py#L505) 
  Python calls.
+ DMR++ obtains the same information by calling 
+ [HDF5 C API](https://github.com/OPENDAP/bes/blob/master/modules/dmrpp_module/build_dmrpp_util.cc#L649) 
+ directly.
  
  Although the basic idea is same, 
  there are a few differences between them.
@@ -59,8 +62,11 @@ OPeNDAP Hyrax [DMR++](https://docs.opendap.org/index.php?title=DMR%2B%2B).
  [DataTree](https://github.com/xarray-contrib/datatree) 
  reports an error in reading a NASA HDF5 data product.
  See [DataTree](DataTree) for the details.
- Unidata [ncZarr](https://docs.unidata.ucar.edu/nug/current/nczarr_head.html) 
+ 
+ Unidata [NCZarr](https://docs.unidata.ucar.edu/nug/current/nczarr_head.html) 
  can't read Kerchunk file.
+ NCZarr also has other issues in handling Zarr files. 
+ See [NCZarr](NCZarr) for the details.
  
 ### DMR++
   
