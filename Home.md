@@ -45,19 +45,18 @@ OPeNDAP Hyrax [DMR++](https://docs.opendap.org/index.php?title=DMR%2B%2B).
  
 | Workflow | Kerchunk | DMR++ |
 | -------- | -------- | ------- |
-| source | HDF5/netCDF/grib/fits | HDF5 |
+| source | HDF5/fits/grib2/netCDF3/tiff | HDF5 |
 | language | Python | C/C++ |
 | schema | zarr v2 | dmrpp/1.0.0 |
 | output | json | xml |
 | aggregation | fsspec+multizarr API | NcML |
-| subchunk | Yes | n/a |
+| inline threshold | Yes | No |
+| subchunking | Yes for netCDF-3 | No |
 
  The Kerchunk development is still active.
- It has some issues with NASA HDF5/netCDF-4 data products.
+ Thus, it has some issues with NASA HDF5/netCDF-4 data products.
  See [Kerchunk](Kerchunk) for the details.
  
-
-
  Reading NASA data through (nc)Zarr/xarray also has some interoperability 
  issues.
  For example, an xarray-based 
