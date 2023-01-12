@@ -18,6 +18,10 @@ Individual dataset defines it in a list after `.zarray` name and before offset/l
 ```json
 "dset\/0.0.0":["filename.h5",340476109,5642]
 ```
+## Conversion Algorithm
+
+* Store `href` value.
+* Use the value for `zarray`. 
 
 # Group
 
@@ -29,7 +33,11 @@ DMR++ uses nested XML structure.
 
 Kerchunk flattens it with full path name.
 
+## Conversion Algorithm
 
+* Keep track of paraent group names.
+* Concatenate them using `\/`.
+* Use the concatenated value as `.zgroup` prefix.
 
 # Dimension
 
@@ -86,7 +94,9 @@ _1\"]}"
 
 ### DMR++
 
-DRM defines them at the end using `dmrpp:chunks` tag inside an array type tag like `Int8`.
+DMR++ defines them at the end using `dmrpp:chunks` tag 
+inside an array type tag like `Int8`.
+
 ```xml
 <Int8 name="int8_dset">
   <Dim></Dim>
