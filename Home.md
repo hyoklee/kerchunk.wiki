@@ -56,6 +56,8 @@ OPeNDAP Hyrax [DMR++](https://docs.opendap.org/index.php?title=DMR%2B%2B).
  It has some issues with NASA HDF5/netCDF-4 data products.
  See [Kerchunk](Kerchunk) for the details.
  
+
+
  Reading NASA data through (nc)Zarr/xarray also has some interoperability 
  issues.
  For example, an xarray-based 
@@ -67,6 +69,9 @@ OPeNDAP Hyrax [DMR++](https://docs.opendap.org/index.php?title=DMR%2B%2B).
  can't read Kerchunk file.
  NCZarr also has other issues in handling Zarr files. 
  See [NCZarr](NCZarr) for the details.
+ 
+ We have tested the above software packages to cross-examine 
+ if Kerchunk missed any information from the original HDF5.
  
 ### DMR++
   
