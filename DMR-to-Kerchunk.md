@@ -3,9 +3,9 @@
 
 # File reference
 
-## DMR
+## DMR++
 
-DMR defines it at the top.
+DMR++ defines it at the top.
 ```xml
 <Dataset
 dmrpp:href="file:///usr/share/hyrax/filename.h5"
@@ -21,9 +21,9 @@ Individual dataset defines it in a list after `.zarray` name and before offset/l
 
 # Group
 
-## DMR
+## DMR++
 
-DMR uses nested XML structure.
+DMR++ uses nested XML structure.
 
 ## Kerchunk
 
@@ -33,7 +33,7 @@ Kerchunk flattens it with full path name.
 
 # Dimension
 
-## DMR
+## DMR++
 
 DMR++ can have `Dimension` under group.
 ```xml
@@ -84,7 +84,7 @@ _1\"]}"
 
 ## Offset/Length
 
-### DMR
+### DMR++
 
 DRM defines them at the end using `dmrpp:chunks` tag inside an array type tag like `Int8`.
 ```xml
@@ -112,7 +112,7 @@ Kerchunk has `base64:` [value](https://github.com/fsspec/kerchunk/blob/main/kerc
 
 ## Chunking
 
-### DMR
+### DMR++
 
 Chunk position increases by array index.
 ```xml
@@ -141,9 +141,9 @@ Chunk position increases by 1.
 ## Compact
 
 Compact dataset needs special attention.
-DMR encodes the value in base64.
+DMR++ encodes the value in base64.
 
-### DMR
+### DMR++
 
 The `ancillary_data/version` in ATL08 has [base64-encoded](https://www.base64decode.org) value.
 `fillValue` is `unsupported-string`.
@@ -192,7 +192,7 @@ The `/ancillary_data/release` has value `3`. h5dump reports `003`.
 ## Conversion Algorithm
 
 Divide `chunkPositionInArray` by `<dmrpp:chunkDimensionSizes>1 1023 2047</dmrpp:chunkDimensionSizes>`.
-Add an option to put values directly for small chunks. (This will require reading HDF5 file from DMRPP.)
+Add an option to put values directly for small chunks. (This will require reading HDF5 file from DMRPP++.)
 
 ## Questions
 
@@ -202,13 +202,13 @@ Add an option to put values directly for small chunks. (This will require readin
 
 # Attribute
 
-## DMR
+## DMR++
 
 `_FillValue` is attribute.
 
 Dimension has its own XML tag.
 
-DMR generates extra `build_dmrpp_metadata` attribute.
+DMR++ generates extra `build_dmrpp_metadata` attribute.
 This attribute can set a strategy for Kerchunk conversion program
 when`EnableCF` is `true` (e.g., `<Dimension>` and `<Map>` processing).
 
