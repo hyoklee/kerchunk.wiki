@@ -3,7 +3,11 @@
 
 # File Reference
 
-What if there's no `.zarray` in file?
+If there's no dataset in an HDF5 file, 
+Kerchunk has no `.zarray`.
+Thus, you can't obtain the referenced file name from Kerchunk
+because `.zarray` is the only place that has the input file name.
+DMR++ always requires a file name.
 
 ## Conversion Algorithm
 * If `.zarray` is available, use the reference file name for `<Dataset>`.
@@ -39,8 +43,10 @@ The content of`<Dimension>` doesn't have to match `<Dim>`.
 Collect all chunk offset/length from `.zarray`s of same name.
 
 Combine compressor and filters into one.
-* `"compressor\":{\"id\":\"zlib\",\"level\":7}` maps to `<dmrpp:chunks compressionType="deflate"`
-* `\"filters\":[{\"elementsize\":2,\"id\":\"shuffle\"}]` maps to `<dmrpp:chunks compressionType="shuffle"`
+* `"compressor\":{\"id\":\"zlib\",\"level\":7}` maps to 
+`<dmrpp:chunks compressionType="deflate"`
+* `\"filters\":[{\"elementsize\":2,\"id\":\"shuffle\"}]` maps to 
+`<dmrpp:chunks compressionType="shuffle"`
 If the values are `null`, don't map.
 
 `"fill_value":null` maps to a default smallest value. E.g.,`<dmrpp:chunks fillValue="-2147483647"`.
