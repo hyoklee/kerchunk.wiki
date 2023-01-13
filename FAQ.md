@@ -1,9 +1,9 @@
 This FAQ is based on Docker Hyrax.
 
-# Hyrax throws 500 error. How can I fix it?
+# Hyrax on Docker throws 500 error. How can I fix it?
 
 1. Copy .dmrpp and .h5 files to /tmp/dmrpp.
-2. Restart the Docker image.
+2. Restart the Hyrax Docker image.
 
 # How can I generate DMR++ from Hyrax on Docker?
 
