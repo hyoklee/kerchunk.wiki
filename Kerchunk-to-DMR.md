@@ -12,12 +12,14 @@ DMR++ always requires a file name.
 ## Conversion Algorithm
 * If `.zarray` is available, use the reference file name for `<Dataset>`.
 Otherwise, use the JSON file name for `<Dataset>`.
+* Throw error if `.zarray` specifies unsupported file format or protocol.
 
 # Group
 
 Both do not have the notion of root group.
 
 ## Conversion Algorithm
+
 * For each `.zgroup`, split by '/' character and build XML tree.
 * Remove group hierarchy if `EnableCF` option is true.
   * Add `fullnamepath` attribute under the dataset.
@@ -60,6 +62,7 @@ The [inline_threshold](https://github.com/fsspec/kerchunk/blob/main/kerchunk/hdf
 
 
 ## Conversion Algorithm
+
 * Find a matching Group in the XML tree based on the `.zarray` name.
 * Use `dtype` to create one of array tag (e.g., `<Int8>`).
 * Map `fill_value` to `<Array>`.
