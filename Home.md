@@ -52,6 +52,7 @@ OPeNDAP Hyrax [DMR++](https://docs.opendap.org/index.php?title=DMR%2B%2B).
 | aggregation | fsspec+multizarr API | NcML |
 | inline threshold | Yes | No |
 | subchunking | Yes for netCDF-3 | No |
+| IPFS | Yes | No |
 
  The Kerchunk development is still active.
  Thus, it has some issues with NASA HDF5/netCDF-4 data products.
