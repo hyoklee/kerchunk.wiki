@@ -210,8 +210,10 @@ Add an option to put values directly for small chunks.
 ## Questions
 
 * Is DMR++ `unsupported-string` equal to Kerchunk `null` always?
-* Is Kerchunk `order:C` required?
-
+* Is Kerchunk `order:C` required for `<dmrpp:compact>`?
+  * Cf. `<dmrpp:chunks fillValue="0" byteOrder="LE">`
+  * Kerchunk can drop this in the future like DMR++ did.
+  
 # Attribute
 
 ## DMR++
