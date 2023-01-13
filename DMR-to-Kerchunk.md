@@ -84,7 +84,7 @@ _1\"]}"
 
 ## Conversion Algorithm
 
-* Ignore useless Dimensions.
+* Ignore useless `Dimension`s.
   * Or preserve them as attributes under `zgroup`.
 * Drop path name from `Dim` and match `Dimension` to get `Dim`'s size.
  
@@ -155,7 +155,8 @@ DMR++ encodes the value in base64.
 
 ### DMR++
 
-The `ancillary_data/version` in ATL08 has [base64-encoded](https://www.base64decode.org) value.
+The `ancillary_data/version` in ATL08 has 
+[base64-encoded](https://www.base64decode.org) value.
 `fillValue` is `unsupported-string`.
 
 ```
@@ -201,14 +202,15 @@ The `/ancillary_data/release` has value `3`. h5dump reports `003`.
 
 ## Conversion Algorithm
 
-Divide `chunkPositionInArray` by `<dmrpp:chunkDimensionSizes>1 1023 2047</dmrpp:chunkDimensionSizes>`.
-Add an option to put values directly for small chunks. (This will require reading HDF5 file from DMRPP++.)
+Divide `chunkPositionInArray` by 
+`<dmrpp:chunkDimensionSizes>1 1023 2047</dmrpp:chunkDimensionSizes>`.
+Add an option to put values directly for small chunks. 
+(This will require reading HDF5 file from DMR++.)
 
 ## Questions
 
-* Is `unsupported_characters` = `null` always?
-* Is `order:C` in Kerchunk required?
-
+* Is DMR++ `unsupported-string` equal to Kerchunk `null` always?
+* Is Kerchunk `order:C` required?
 
 # Attribute
 
