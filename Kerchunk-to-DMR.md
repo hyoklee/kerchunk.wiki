@@ -80,7 +80,8 @@ DMR++ requires type.
 
 ## Conversion Algorithm
 
-* Infer type from attribute value(s).
+* Infer type from attribute value(s). 
+  * Use the largest possible type. (e.g., `Int64` and `Float64`)
 * Put them under specific group or dataset XML tag.
 * Generate full `Core/StructMetadata` content if `EnableCF` option is true.
 * Handle escape character: E.g., `\\\"Final\\\"` to `&quot;`
