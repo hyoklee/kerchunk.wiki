@@ -85,7 +85,7 @@ DMR++ requires type.
 * Put them under specific group or dataset XML tag.
 * Generate full `Core/StructMetadata` content if `EnableCF` option is true.
 * Handle escape character: E.g., `\\\"Final\\\"` to `&quot;`
-* For provenance, add an attribute similar to `build_dmrpp_metadata`:
+* For provenance, add an optional attribute similar to `build_dmrpp_metadata`:
 ```
     <Attribute name="kerchunk_to_dmrpp_metadata" type="Container">
         <Attribute name="kerchunk_to_dmrpp" type="String">
