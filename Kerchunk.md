@@ -10,7 +10,7 @@ and doesn't repeat the same dataset name from the previous file.
 
 * /geostationary: ```IndexError: too many indices for array; expected 0, got 1```
 * /crs: ```IndexError: too many indices for array; expected 0, got 1```
-* /dt_analysis: ```ValueError: Shuffle buffer is not an integer multiple of elementsize```
+* /dt_analysis: ```ValueError: Shuffle buffer is not an integer multiple of elementsize``` [#342](https://github.com/fsspec/kerchunk/issues/342)
 * /l2p_flags: ```ValueError: cannot reshape array of size 106751 into shape (1,1800,3600)```
 * /quality_level: ```ValueError: cannot reshape array of size 94601 into shape (1,2250,4500)```
 * /satellite_zenith_angle: ```ValueError: Shuffle buffer is not an integer multiple of elementsize```
