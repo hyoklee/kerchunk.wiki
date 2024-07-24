@@ -45,7 +45,7 @@ OPeNDAP Hyrax [DMR++](https://docs.opendap.org/index.php?title=DMR%2B%2B).
  
 | Workflow | Kerchunk | DMR++ |
 | -------- | -------- | ------- |
-| source | HDF5/fits/grib2/netCDF3/tiff | HDF5 |
+| source | HDF5/fits/grib2/netCDF3/tiff | HDF5/HDF4 |
 | language | Python | C/C++ |
 | schema | zarr v2 | dmrpp/1.0.0 |
 | output | json | xml |
